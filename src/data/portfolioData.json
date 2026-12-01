@@ -107,14 +107,14 @@
     },
     {
       "slug": "asmi-transfert",
-      "seoTitle": "Landing page fintech Afrique-Europe en Next.js | ASMI",
-      "seoDescription": "Étude de cas : landing page fintech de transfert d'argent Afrique-Europe en Next.js, pensée pour la confiance. Par Clovis Ahouandjinou, développeur full stack.",
-      "lastModified": "2026-10-18",
+      "seoTitle": "Landing page fintech de retrait Mobile Money au Bénin en Next.js | ASMI",
+      "seoDescription": "Étude de cas : landing page fintech pour retirer Western Union, MoneyGram et Ria sur Mobile Money au Bénin, en Next.js, pensée pour la confiance. Par Clovis Ahouandjinou, développeur full stack.",
+      "lastModified": "2026-12-01",
       "title": "ASMI Transfert",
       "eyebrow": "Mission réalisée pour HustlerLabs",
       "company": "HustlerLabs",
       "repoUrl": "https://github.com/Dilane17/asmi-transfert",
-      "liveUrl": "https://asmitransfert-landing.vercel.app",
+      "liveUrl": "https://www.asmitransfert.com",
       "screenshots": [
         {
           "src": "/case-studies/asmi-transfert/hero.png",
@@ -124,13 +124,13 @@
       ],
       "tagline": "Transformer une promesse de marque fintech en landing page claire, moderne et immédiatement rassurante.",
       "summary": "Projet réalisé comme collaborateur chez HustlerLabs pour concevoir une landing page de transfert de fonds orientée clarté, confiance et qualité perçue.",
-      "problem": "Le produit devait se présenter comme une solution de transfert de fonds nouvelle génération pour l'Afrique et l'Europe, avec un discours clair, une hiérarchie forte et un niveau de finition capable d'inspirer confiance dès les premiers écrans.",
+      "problem": "Le produit devait se présenter comme une solution qui permet de retirer un transfert Western Union, MoneyGram ou Ria sur Mobile Money (MTN, Moov, Celtiis) au Bénin, avec un discours clair, une hiérarchie forte et un niveau de finition capable d'inspirer confiance dès les premiers écrans.",
       "solution": "J'ai participé à la conception et à l'implémentation d'une landing page moderne, responsive et animée, structurée autour d'un message simple, d'un design system assumé et d'une narration produit pensée pour rassurer.",
       "techStack": [
         "Next.js",
         "TypeScript",
         "Tailwind CSS",
-        "Framer Motion",
+        "GSAP",
         "SEO"
       ],
       "ctaLabel": "Voir le case study",
@@ -150,7 +150,7 @@
       ],
       "proofPoints": [
         "README public décrivant le design system, les sections et la stack",
-        "Présence de Framer Motion et d'un travail de finition assumé",
+        "Animations GSAP au défilement (sections épinglées, téléphone partagé entre sections) et travail de finition assumé",
         "Base Next.js moderne orientée qualité perçue et performance mobile"
       ],
       "recruiterTakeaways": [

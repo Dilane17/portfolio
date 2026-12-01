@@ -48,9 +48,9 @@ const repoInsights: Record<
   },
   "asmi-transfert": {
     heroLead:
-      "ASMI Transfert est une landing fintech conçue pour présenter une solution de transfert de fonds entre l'Afrique et l'Europe avec un message clair, une identité forte et une expérience rassurante.",
+      "ASMI Transfert est une landing fintech conçue pour présenter une solution de retrait de transferts Western Union, MoneyGram et Ria sur Mobile Money au Bénin, avec un message clair, une identité forte et une expérience rassurante.",
     context: [
-      "Le README décrit une landing page Next.js avec sections complètes : navbar, hero, statistiques, services, process, sécurité, témoignages, FAQ, CTA download et footer.",
+      "Le site en ligne (asmitransfert.com) est une landing page Next.js animée avec GSAP : hero, manifeste, parcours en 4 étapes, avant/après, preuves, sécurité, réseaux, FAQ, appel au téléchargement (Google Play) et pages dédiées par réseau (Western Union, MoneyGram, Ria).",
       "Le travail reposait sur une direction de marque marquée : rouge principal, bleu secondaire, section sécurité sombre, typographie Karst et composants réutilisables.",
       "L'enjeu principal était la confiance. Dans une expérience fintech, la hiérarchie du message, la sécurité perçue, les animations et les finitions SEO comptent autant que le rendu visuel.",
     ],
