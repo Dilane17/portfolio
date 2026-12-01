@@ -41,7 +41,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         title: "Une expérience Afrique et Europe",
-        text: "J'ai conçu une landing page fintech de transfert de fonds entre l'Afrique et l'Europe (ASMI Transfert) et un site pour un studio audiovisuel entre Cotonou et Paris (Atelier Bossart).",
+        text: "J'ai conçu une landing page fintech pour retirer des transferts internationaux sur Mobile Money au Bénin (ASMI Transfert) et un site pour un studio audiovisuel entre Cotonou et Paris (Atelier Bossart).",
       },
       {
         title: "Réponse en 24 h en moyenne",
